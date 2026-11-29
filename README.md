@@ -252,6 +252,7 @@ How to calculate totals using $sum.
 How to sort documents using $sort.
 How to limit results using $limit.
 How to perform customer-wise and category-wise sales analysis.
+
 👨‍💻 Author : Yanala Sri Vinay Sai Manikanta
 MongoDB Aggregation Practice Project
 
