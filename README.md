@@ -254,6 +254,7 @@ How to limit results using $limit.
 How to perform customer-wise and category-wise sales analysis.
 
 👨‍💻 Author : Yanala Sri Vinay Sai Manikanta
+
 MongoDB Aggregation Practice Project
 
 ⭐ If you find this project useful, feel free to star the repository!
